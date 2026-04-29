@@ -68,7 +68,7 @@ The objective is to identify key drivers of loan defaults, understand borrower b
 
 ![dashboard_snapo](https://github.com/ashwinithigale03/Loan-Overview-Dashboard/raw/main/Loan%20Overview%20Dashboard3.png)
 
-📄 [View Full Report](https://github.com/ashwinithigale03/Loan-Overview-Dashboard/raw/main/Loan%20Overview%20Dashboard.pdf)
+### Download Report📄 [View Full Report](https://github.com/ashwinithigale03/Loan-Overview-Dashboard/raw/main/Loan%20Overview%20Dashboard.pdf)
 
 ### 📂 Project Workflow
 
